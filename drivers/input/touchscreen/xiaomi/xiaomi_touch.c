@@ -578,10 +578,11 @@ static struct attribute *touch_attr_group[] = {
 #if XIAOMI_ROI
 	&dev_attr_partial_diff_data.attr,
 #endif
-	&dev_attr_resolution_factor.attr, NULL,
+	&dev_attr_resolution_factor.attr,
 #ifdef CONFIG_TOUCHSCREEN_NEW_PEN_CONNECT_STRATEGY
 	&dev_attr_pen_connect_strategy.attr,
 #endif // CONFIG_TOUCHSCREEN_NEW_PEN_CONNECT_STRATEGY
+	NULL,
 };
 
 static const struct of_device_id xiaomi_touch_of_match[] = {
